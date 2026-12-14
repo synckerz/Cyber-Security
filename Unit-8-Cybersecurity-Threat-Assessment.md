@@ -1,33 +1,31 @@
 # Cybersecurity Threat Assessment and Mitigation Plan for an AI-Powered University Learning Management System
 
-## 1. Introduction
+## 1. Introduction and Business Scenario
 
-Cybersecurity is important for protecting business systems, networks and personal information. This report examines a hypothetical university that uses an AI-powered Learning Management System (LMS). The platform allows students and lecturers to access learning materials, submit assignments, check grades and communicate online. It also uses AI features, such as chatbots and learning recommendations. However, storing personal and academic information creates security risks that the university needs to manage.
+This report examines a hypothetical university that uses an AI-powered Learning Management System (LMS). Students and lecturers use it to access course materials, submit assignments, view grades and communicate. An AI chatbot answers questions and suggests learning materials. As the system stores personal details and academic records, an attack could affect privacy and university activities.
 
-## 2. Identified Threats and Vulnerabilities
+## 2. Threat Assessment
 
-One major threat is phishing. Students and lecturers may receive fake emails that look like official university messages. These emails may contain harmful links designed to steal login details.
+Phishing is a major threat. Attackers may send fake university emails to trick students or staff into sharing passwords. A stolen account could let an attacker view private information or change academic records. This risk is high because phishing messages are common.
 
-Another risk is unauthorised access. Weak passwords and poor access controls can allow attackers to enter user accounts and access private information. The system may also face malware and ransomware attacks through infected files uploaded by users.
+Weak passwords and poor access settings can also lead to unauthorised access. For example, a student might see information meant for a lecturer. Malware and ransomware are further risks. An infected assignment file could introduce harmful software, while ransomware could lock files and stop the LMS from working. A data breach could expose names, email addresses and grades. The AI chatbot creates another risk if users enter private details or if it can access more student data than necessary.
 
-Data breaches are another important concern because the LMS stores personal details, passwords and academic records. If attackers gain access to this information, students' privacy could be affected. AI-related risks should also be considered because the chatbot may process sensitive information during conversations.
+## 3. Mitigation Plan
 
-## 3. Mitigation Strategies
+The university should require multi-factor authentication (MFA) for students and staff. MFA asks users to confirm their identity in an extra way, so a stolen password alone is less useful. Firewalls should control network traffic, while an Intrusion Detection System (IDS) can help the IT team notice unusual activity.
 
-The university should introduce several security measures to reduce these risks. First, multi-factor authentication (MFA) should be required for students and staff. This provides an additional layer of protection even if a password is stolen. Firewalls and Intrusion Detection Systems (IDS) should also be used to monitor network traffic and identify suspicious activities.
+Role-based access control (RBAC) should ensure that users only access information needed for their roles. Uploaded files should be scanned for malware, and software should be updated to fix known security problems. Backups should be stored separately and tested so the university can restore its service after an attack.
 
-Encryption is another important security measure. AES-256 encryption can protect stored information, while TLS 1.3 can protect data transferred between users and the LMS. The university should also use role-based access control (RBAC) to ensure that users can only access information related to their responsibilities.
+Sensitive data should be encrypted. AES-256 can protect stored data, while TLS 1.3 can protect information sent between users and the LMS. Encryption keys must be stored safely. An incident response plan should explain how staff report and manage an attack.
 
-Regular software updates, security audits and malware scanning should be performed. The university should also create regular backups and prepare a disaster recovery plan to restore important information after a cyberattack.
+## 4. Legal, Ethical and Professional Considerations
 
-## 4. Legal, Ethical and Compliance Considerations
+Where GDPR applies, the university must have a lawful reason to use personal data, collect only what it needs and explain how the data is used. It must protect the information and report a personal data breach to the relevant authority within 72 hours when the law requires it.
 
-The university must follow data protection regulations such as the General Data Protection Regulation (GDPR), where applicable. GDPR requires organisations to handle personal information responsibly and protect individuals' privacy. The university should explain how student information is collected, stored and used.
+ISO/IEC 27001 is not a law. It is an international standard that helps organisations manage information security. It can guide the university in identifying risks, setting security rules and reviewing its protection measures.
 
-ISO/IEC 27001 is another important framework that helps organisations establish and maintain an Information Security Management System (ISMS). Following this framework can improve security management and reduce risks.
-
-Ethically, the university has a responsibility to protect student confidentiality and use AI responsibly. Students should understand when their information is processed by AI tools. The university should also ensure that AI systems do not misuse personal data or produce unfair results.
+The university has an ethical duty to respect student privacy. Students should be told when AI tools use their information. The chatbot should not have unnecessary access to student records, and important decisions should be checked by a person. Staff should handle information responsibly and report security problems quickly.
 
 ## 5. Conclusion
 
-In conclusion, an AI-powered university LMS provides useful educational services but also creates cybersecurity challenges. Phishing, unauthorised access, malware and data breaches can affect both students and the university. By using MFA, firewalls, encryption, access controls and regular backups, the university can reduce these risks. Following GDPR and ISO/IEC 27001 principles can also support responsible security practices. Effective cybersecurity requires continuous monitoring, proper planning and respect for user privacy.
+The LMS supports learning, but phishing, weak access controls, malware, ransomware and data exposure could harm students and interrupt university services. MFA, firewalls, access controls, encryption, backups and staff training can reduce these risks. Regular reviews and responsible data use are also needed to keep the system safe.
